@@ -1,4 +1,4 @@
-FROM composer:2.5.8 as build
+FROM composer:2.9.7 as build
 
 COPY . /app/
 RUN composer install --prefer-dist --no-dev --optimize-autoloader --no-interaction
